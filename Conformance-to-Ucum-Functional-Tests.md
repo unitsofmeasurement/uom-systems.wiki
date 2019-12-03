@@ -30,13 +30,24 @@ In the above example, the id is used as a identifier to recognize a passing or a
 ### DisplayNameGeneration
 This section tests whether the framework is able to print out a correct human readable form of the units. Here is an example
 
-Example 1: `<case id="2-104" unit="m[H2O]" display="(meter of water column)"/>`
+Example: `<case id="2-104" unit="m[H2O]" display="(meter of water column)"/>`
 
 In the above test case, the display attribute shows the human readable form of the unit that the framework should comply to.
 
 ***
 ### Conversion
+This section lists out test cases for units conversion. Here is example
 
+Example: `<case dstUnit="s/m" id="3-116" outcome="6300" srcUnit="s/mm" value="6.3"/>`
+
+In the above example conversion from source unit must be equal to the value of the outcome attribute
 
 ***
 ### Multiplication
+Example:
+
+` <case id="4-101" u1="g" u2="m" uRes="g.m" v1="1.5" v2="2" vRes="3.0"/>`
+
+`<case id="4-102" u1="m" u2="g" uRes="g.m" v1="2" v2="1.5" vRes="3.0"/>`
+
+Given v1/u1, and v2/u2, multiply them together - should get something that is canonically equal to vRes/uRes
