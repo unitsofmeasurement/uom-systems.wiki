@@ -24,7 +24,7 @@ Example 1: `<case id="1-101" unit="m" valid="true"/>`
 
 Example 2: `<case id="1-102" unit="m/" valid="false" reason="/ is not followed by a term"/>`
 
-In the above example, the id is used as an identifier to recognize a passing or a failing test. The **unit** attribute represents the unit that should be valid or not; based on the valid attribute value. The value **true** of the attribute **valid** indicate that the unit should be available on the framework and the value **false** indicate the opposite. The attribute reason which is only exists when the valid attribute is false gives the reason why the unit should not be available
+In the above example, the id is used as a reference to a test case. The **unit** attribute represents the unit that should be valid or not; based on the valid attribute value. The value **true** of the attribute **valid** indicate that the unit should be available in your implementation and the value **false** indicate the opposite. The attribute reason which is only exists when the valid attribute is false gives the reason why the unit should not be available.
 
 ***
 ### DisplayNameGeneration
